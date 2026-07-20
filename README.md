@@ -40,16 +40,20 @@ Where Rainfall focused on fundamentals of memory corruption, Override raises the
 
 For each level, the goal is to escalate from the current user to the next by exploiting a specific weakness in a provided SUID/protected binary, ultimately recovering that level's flag.
 
-----
+| N°    | Name                        | Topic                                          | Flag                                     |
+|:-----:|-----------------------------|------------------------------------------------|------------------------------------------|
+| Flag0 | just comparing numbers      | Basic logic / integer comparison               | level00                                  |
+| Flag1 | shellcode                   | Custom shellcode injection                     | uSq2ehEGT6c9S24zbshexZQBXUGrncxn5sD5QfGL |
+| Flag2 | GOT                         | Global Offset Table overwrite                  | PwBLgNa8p8MTKW57S7zxVAQCxnCpV8JqTTs9XEBv |
+| Flag3 | debug logic                 | Debugger-aware / anti-debug logic              | Hh74RPnuQ9sa5JAEXgNWCqz7sXGnh5J5M9KfPg3H |
+| Flag4 | buffer overflow             | Classic stack-based buffer overflow            | kgv3tkEb9h2mLkRsPkXRfc2mHbjMxQzvb2FrgKkf |
+| Flag5 | got + shell env             | GOT hijack combined with environment variables | 3v8QLcN5SAhPaZZfEasfmXdwyR59ktDEMAwHF3aN |
+| Flag6 | decode serial hashing algo  | decode serial hashing algo                     | h4GtNnaMs2kZFN92ymTr2DcJHAzMfzLW25Ep59mq |
+| Flag7 | intiger overflow            | intiger overflow                               | GbcPDRgsFK77LNnnuh7QyFYA2942Gp8yKj9KrWD8 |
+| Flag8 | symbol                      | symbol                                         | 7WJ6jFBzrcjEYXudxnM3kdW7n3qyxR6tk2xGrkSC |
+| Flag9 | buffer overflow	            | buffer overflow	                               | fjAwpJNs2vvkFLRebEvAQ2hFZ4uQBWfHRsP62d8S |
+| end   |_____________________________| ______________________________________________ | j4AunAPDXaJxxWjYEUxpanmvSgRDV3tpA5BEaBuE |
 
-|  N°   |          Name          |                     Topic                      |                   Flag                   |
-|:-----:|------------------------|------------------------------------------------|------------------------------------------|
-| Flag0 | just comparing numbers | Basic logic / integer comparison               | level00                                  |
-| Flag1 | shellcode              | Custom shellcode injection                     | uSq2ehEGT6c9S24zbshexZQBXUGrncxn5sD5QfGL |
-| Flag2 | GOT                    | Global Offset Table overwrite                  | PwBLgNa8p8MTKW57S7zxVAQCxnCpV8JqTTs9XEBv |
-| Flag3 | debug logic            | Debugger-aware / anti-debug logic              | Hh74RPnuQ9sa5JAEXgNWCqz7sXGnh5J5M9KfPg3H |
-| Flag4 | buffer overflow        | Classic stack-based buffer overflow            | kgv3tkEb9h2mLkRsPkXRfc2mHbjMxQzvb2FrgKkf |
-| Flag5 | got + shell env        | GOT hijack combined with environment variables | 3v8QLcN5SAhPaZZfEasfmXdwyR59ktDEMAwHF3aN |
 
 > Flags are intentionally **not reproduced** in this README — see [Write-ups](#write-ups) for detailed solutions per level.
 
@@ -151,4 +155,9 @@ Each folder contains a `README.md` explaining the vulnerability, the exploit/pat
 ## Disclaimer
 
 This project was completed for **educational purposes** as part of a 42 School–style security curriculum. All techniques documented here target intentionally vulnerable binaries provided within the Override ISO and are **not** intended for use against systems you do not own or have explicit authorization to test.
+
+
+## Team
+
+This project was written as a team with the awesome **[@onaciri](https://github.com/onaciri)**.
 
